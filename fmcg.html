@@ -608,8 +608,8 @@ html:lang(fr) #top main.goods .hero h1{font-size:clamp(1.875rem,3.5vw,2.9rem)}
 #top .goods .hero aside .btn:first-child:after{content:' →';margin-left:6px}
 #top .goods .hero aside .outline{background:white;border:1px solid #cfcafa;color:#5349bd}
 #top .goods .hero aside .outline:hover{background:#efedff}
-@media(min-width:941px){#top .goods .intro-band .hero{grid-template-columns:54% 44%;gap:2%;padding-block:clamp(44px,4.4vw,68px)}}
-@media(max-width:940px){#top .goods .intro-band .hero{background:linear-gradient(#fff,#f2efff);gap:14px}#top main.goods .industry-art{max-width:340px}}
+@media(min-width:941px){#top .goods .intro-band .hero{grid-template-columns:54% 44%;gap:2%}}
+@media(max-width:940px){#top .goods .intro-band .hero{background:linear-gradient(#fff,#f2efff);gap:24px}#top main.goods .industry-art{max-width:340px}}
 @media(max-width:560px){#top main.goods .industry-art{max-width:270px}#top .goods .hero aside{gap:10px}}
 #challenges{background:#f5f6ff;color:#212240;padding:var(--section-space) 0}
 #challenges>div{display:block;width:min(90%,1120px)}
@@ -660,9 +660,9 @@ html:lang(fr) #top main.goods .hero h1{font-size:clamp(1.875rem,3.5vw,2.9rem)}
 #benefits li:last-child{padding:0}
 #benefits li:not(:last-child):before{content:'';position:absolute;left:21px;top:44px;bottom:0;border-left:2px dashed #dad6fc}
 #benefits span{display:grid;place-items:center;flex:none;width:44px;height:44px;background:#eeeaff;color:#554bc5;border-radius:50%;font-weight:600}
-#benefits h3{font-size:var(--sub-size);line-height:1.3;margin:0 0 0}
+#benefits h3{font-size:var(--sub-size);line-height:1.3;letter-spacing:-.015em;margin:0}
 #benefits li p{font-size:1rem}
-@media(max-width:850px){#benefits>div{grid-template-columns:1fr;gap:30px}#benefits svg{max-width:270px}#benefits li{gap:13px;padding-bottom:22px}}
+@media(max-width:850px){#benefits>div{grid-template-columns:1fr;gap:var(--content-gap)}#benefits svg{max-width:270px}#benefits li{gap:13px;padding-bottom:22px}}
 
 :is(#erp-services,#features){padding:var(--section-space) 0;background:#f5f6ff;text-align:center;color:#212240}
 :is(#erp-services,#features)>div{display:block;width:min(90%,1120px);margin:auto}
@@ -687,16 +687,16 @@ html:lang(fr) #top main.goods .hero h1{font-size:clamp(1.875rem,3.5vw,2.9rem)}
 #features li{padding:20px 22px 24px;border-radius:20px;text-align:center;background:white;box-shadow:0 5px 20px #30267009}
 #features svg{display:block;width:124px;max-width:100%;margin:0 auto 12px}
 #features h3{font-size:var(--sub-size);line-height:1.3;letter-spacing:-.015em;margin:0;text-wrap:balance}
-#top .goods #features li p{font-size:1rem;line-height:1.55;text-wrap:pretty;margin:9px auto 0;max-width:36ch}
+#top .goods #features li p{font-size:1rem;line-height:1.6;text-wrap:pretty;margin:8px auto 0;max-width:36ch}
 @supports(grid-template-rows:subgrid){#features li{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-items:start}}
 @media(min-width:1180px){
 #top #features>div{width:min(94%,1320px);max-width:none}
 #features ol{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 #features li{padding:18px clamp(13px,1.15vw,18px) 22px}
-#features h3{font-size:1.125rem;align-self:center}
+#features h3{font-size:var(--sub-size);align-self:center}
 #features svg{width:112px}
 }
-@media(max-width:620px){#features ol{grid-template-columns:1fr;gap:16px}#features li{padding:18px 20px 22px}#features svg{width:120px;margin-bottom:8px}#features .feature-heading{text-align:center}}
+@media(max-width:620px){#features ol{grid-template-columns:1fr;gap:16px}#features li{padding:18px 20px 22px}#features svg{width:120px;margin-bottom:12px}#features .feature-heading{text-align:center}}
 
 #top .goods #faq{background:white}
 
