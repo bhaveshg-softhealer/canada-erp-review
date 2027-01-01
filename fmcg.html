@@ -711,7 +711,16 @@ html:lang(fr) #top main.goods .hero h1{font-size:clamp(1.875rem,3.5vw,2.9rem)}
 #benefits li:not(:last-child){padding-bottom:var(--content-gap)}
 #benefits svg{margin-top:var(--content-gap)}
 
-#top header.expanded nav{flex-direction:column;align-items:stretch}#top header nav{gap:4px}#top header nav a{min-width:0}#top header nav a span{overflow-wrap:anywhere}#top header .logo{flex-shrink:0}@media(min-width:1001px){#top header>div{height:auto;min-height:80px;padding-block:8px}#top header nav a{padding-block:6px}html:lang(fr) #top header nav a{font-size:.93rem;line-height:1.25}html:lang(fr) #top header nav{padding-left:8px}html:lang(fr) #top header>div{gap:12px}html:lang(fr) #top header nav a svg{display:none}}@media(min-width:1001px){
+#top header.expanded nav{flex-direction:column;align-items:stretch}#top header nav{gap:4px}#top header nav a{min-width:0}#top header nav a span{overflow-wrap:anywhere}#top header .logo{flex-shrink:0}@media(min-width:1001px){#top header>div{height:auto;min-height:80px;padding-block:8px}#top header nav a{padding-block:6px}html:lang(fr) #top header nav a{font-size:.93rem;line-height:1.25}html:lang(fr) #top header nav{padding-left:8px}html:lang(fr) #top header>div{gap:12px}html:lang(fr) #top header nav a svg{display:none}}
+body#top main [id]{scroll-margin-top:calc(var(--nav-height,82px) + 8px)}
+#top>header{position:sticky;top:0;z-index:100;background:white}
+@media(max-width:1000px){
+body#top{padding-top:var(--nav-height,71px)}
+#top>header{position:fixed;inset:0 0 auto;width:100%}
+}
+#top>header.expanded{height:var(--nav-height,71px)}
+#top>header.expanded>div{position:absolute;top:0;left:0;width:100%;padding-inline:4%;background:white;box-shadow:0 10px 24px #21224014;max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain}
+@media(min-width:1001px){
 #top header nav{display:grid;grid-template-columns:auto 1fr 1.25fr;padding-left:12px}
 #top header nav a{padding-inline:8px;gap:7px;text-wrap:balance;font-size:.94rem}
 #top header>div{gap:14px}
@@ -941,5 +950,16 @@ apply(current());
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('expanded')){setOpen(false);toggle.focus()}});
  bar.addEventListener('focusout',e=>{if(e.relatedTarget&&!bar.contains(e.relatedTarget))setOpen(false)});
  matchMedia('(max-width: 1000px)').addEventListener('change',()=>setOpen(false));
+})();
+</script><script>
+(()=>{
+ const stickyBar=document.querySelector('body>header');
+ function measure(){
+  if(!stickyBar.classList.contains('expanded')){
+   document.documentElement.style.setProperty('--nav-height',stickyBar.offsetHeight+'px');
+  }
+ }
+ measure();
+ new ResizeObserver(measure).observe(stickyBar);
 })();
 </script></body></html>
